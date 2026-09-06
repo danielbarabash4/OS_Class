@@ -45,7 +45,7 @@ int main(int argc, char *argv[])
         else
         {
             int res;
-            int wc = wait(&res);
+            wait(&res);
             res = (char)((res / 256) & 255);
 
             printf("%d\n", res);
