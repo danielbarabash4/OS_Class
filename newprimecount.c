@@ -44,8 +44,8 @@ int main(int argc, char **argv)
     total = uval - lval + 1;
 
     flagarr = (char *)mmap(NULL, total * sizeof(char),
-                            PROT_READ | PROT_WRITE,
-                            MAP_SHARED | MAP_ANONYMOUS, -1, 0);
+                           PROT_READ | PROT_WRITE,
+                           MAP_SHARED | MAP_ANONYMOUS, -1, 0);
     if (flagarr == MAP_FAILED)
     {
         perror("mmap");

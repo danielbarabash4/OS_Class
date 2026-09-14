@@ -1,10 +1,7 @@
-all: newprimecount primecount
+all: threadprimecount
 
-newprimecount: newprimecount.c
-	gcc -Wall newprimecount.c -o newprimecount -lrt
-
-primecount: primecount.c
-	gcc -Wall primecount.c -o primecount
+threadprimecount: threadprimecount.c
+	gcc -Wall threadprimecount.c -o threadprimecount -pthread -lm
 
 clean:
-	rm -f newprimecount primecount *.o
+	rm -f threadprimecount *.o
